@@ -2,7 +2,7 @@
 
 **Materia:** Aplicaciones Híbridas  
 **Institución:** Escuela Da Vinci  
-**Alumno:** Facundo Altuna  
+**Alumno:** Facundo Altuna , Francisco Olvares
 **Año:** 2026  
 **Tecnología:** MERN (MongoDB, Express, React y Node.js)
 
