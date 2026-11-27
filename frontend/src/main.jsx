@@ -1,0 +1,15 @@
+import React from 'react'
+import { createRoot } from 'react-dom/client'
+import { BrowserRouter, Routes, Route } from 'react-router-dom'
+import { AuthProvider } from './context/AuthContext'
+import Layout from './components/Layout'
+import Protected from './components/Protected'
+import Juegos from './pages/Juegos'
+import JuegoDetalle from './pages/JuegoDetalle'
+import JuegoForm from './pages/JuegoForm'
+import Jugadores from './pages/Jugadores'
+import JugadorForm from './pages/JugadorForm'
+import Auth from './pages/Auth'
+import './style.css'
+function App(){return <AuthProvider><BrowserRouter><Routes><Route element={<Layout/>}><Route index element={<Juegos/>}/><Route path="videojuegos/:id" element={<JuegoDetalle/>}/><Route path="jugadores" element={<Jugadores/>}/><Route path="ingresar" element={<Auth/>}/><Route path="registro" element={<Auth registro/>}/><Route element={<Protected/>}><Route path="videojuegos/nuevo" element={<JuegoForm/>}/><Route path="videojuegos/:id/editar" element={<JuegoForm/>}/><Route path="jugadores/nuevo" element={<JugadorForm/>}/><Route path="jugadores/:id/editar" element={<JugadorForm/>}/></Route><Route path="*" element={<section className="panel"><h1>Página no encontrada</h1></section>}/></Route></Routes></BrowserRouter></AuthProvider>}
+createRoot(document.getElementById('root')).render(<React.StrictMode><App/></React.StrictMode>)

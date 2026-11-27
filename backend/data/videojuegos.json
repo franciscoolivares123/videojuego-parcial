@@ -1,0 +1,311 @@
+[
+  {
+    "nombre": "DOOM Eternal",
+    "descripcion": "Acción rápida contra hordas demoníacas, con combate y exploración.",
+    "genero": "accion",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "link": "https://store.steampowered.com/app/782330/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/782330/header.jpg"
+  },
+  {
+    "nombre": "Hades",
+    "descripcion": "Escapá del inframundo en una aventura de acción con partidas diferentes.",
+    "genero": "accion",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "link": "https://store.steampowered.com/app/1145360/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/1145360/header.jpg"
+  },
+  {
+    "nombre": "Titanfall 2",
+    "descripcion": "Combatí como piloto y controlá un titán en una campaña de ciencia ficción.",
+    "genero": "accion",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "link": "https://store.steampowered.com/app/1237970/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/1237970/header.jpg"
+  },
+  {
+    "nombre": "Apex Legends",
+    "descripcion": "Formá un equipo de leyendas y competí en combates con habilidades especiales.",
+    "genero": "accion",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "link": "https://store.steampowered.com/app/1172470/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/1172470/header.jpg"
+  },
+  {
+    "nombre": "Rust",
+    "descripcion": "Conseguí recursos, construí una base y sobreviví frente a otros jugadores.",
+    "genero": "accion",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "link": "https://store.steampowered.com/app/252490/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/252490/header.jpg"
+  },
+  {
+    "nombre": "Hollow Knight",
+    "descripcion": "Explorá un reino subterráneo lleno de secretos y desafíos.",
+    "genero": "aventura",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "link": "https://store.steampowered.com/app/367520/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/367520/header.jpg"
+  },
+  {
+    "nombre": "Portal 2",
+    "descripcion": "Resolvé acertijos utilizando portales y las posibilidades del entorno.",
+    "genero": "aventura",
+    "plataformas": [
+      "PC"
+    ],
+    "link": "https://store.steampowered.com/app/620/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/620/header.jpg"
+  },
+  {
+    "nombre": "Terraria",
+    "descripcion": "Explorá un mundo en dos dimensiones, construí y enfrentá criaturas y jefes.",
+    "genero": "aventura",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "link": "https://store.steampowered.com/app/105600/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/105600/header.jpg"
+  },
+  {
+    "nombre": "ARK: Survival Evolved",
+    "descripcion": "Sobreviví en una isla con dinosaurios, construí refugios y domesticá criaturas.",
+    "genero": "aventura",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "link": "https://store.steampowered.com/app/346110/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/346110/header.jpg"
+  },
+  {
+    "nombre": "Undertale",
+    "descripcion": "Recorré un mundo subterráneo y elegí cómo relacionarte con sus habitantes.",
+    "genero": "aventura",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "link": "https://store.steampowered.com/app/391540/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/391540/header.jpg"
+  },
+  {
+    "nombre": "The Witcher 3: Wild Hunt",
+    "descripcion": "Una aventura de rol con decisiones y misiones en un mundo de fantasía.",
+    "genero": "rpg",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "link": "https://store.steampowered.com/app/292030/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/292030/header.jpg"
+  },
+  {
+    "nombre": "Baldur’s Gate 3",
+    "descripcion": "Armá tu grupo y decidí el rumbo de una historia de rol y combate por turnos.",
+    "genero": "rpg",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "link": "https://store.steampowered.com/app/1086940/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/1086940/header.jpg"
+  },
+  {
+    "nombre": "Elden Ring",
+    "descripcion": "Explorá las Tierras Intermedias, desarrollá tu personaje y enfrentá poderosos enemigos.",
+    "genero": "rpg",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "link": "https://store.steampowered.com/app/1245620/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/1245620/header.jpg"
+  },
+  {
+    "nombre": "Stardew Valley",
+    "descripcion": "Restaurá una granja, conocé a los habitantes del pueblo y explorá las minas.",
+    "genero": "rpg",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "link": "https://store.steampowered.com/app/413150/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/413150/header.jpg"
+  },
+  {
+    "nombre": "The Elder Scrolls V: Skyrim Special Edition",
+    "descripcion": "Creá tu personaje y recorré un mundo de fantasía con dragones, magia y misiones.",
+    "genero": "rpg",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "link": "https://store.steampowered.com/app/489830/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/489830/header.jpg"
+  },
+  {
+    "nombre": "Rocket League",
+    "descripcion": "Partidos de fútbol con vehículos, saltos y desafíos en equipo.",
+    "genero": "deportes",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "link": "https://www.rocketleague.com/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/252950/header.jpg"
+  },
+  {
+    "nombre": "NBA 2K24",
+    "descripcion": "Videojuego de básquet con partidos, equipos y distintos modos de juego.",
+    "genero": "deportes",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "link": "https://store.steampowered.com/app/2338770/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/2338770/header.jpg"
+  },
+  {
+    "nombre": "Need for Speed Heat",
+    "descripcion": "Personalizá vehículos y participá en carreras diurnas y nocturnas en Palm City.",
+    "genero": "deportes",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "link": "https://store.steampowered.com/app/1222680/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/1222680/header.jpg"
+  },
+  {
+    "nombre": "Forza Horizon 5",
+    "descripcion": "Recorré paisajes de México y participá en carreras con una gran variedad de autos.",
+    "genero": "deportes",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "link": "https://store.steampowered.com/app/1551360/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/1551360/header.jpg"
+  },
+  {
+    "nombre": "Assetto Corsa",
+    "descripcion": "Conducí autos de competición en circuitos con una simulación de manejo realista.",
+    "genero": "deportes",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "link": "https://store.steampowered.com/app/244210/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/244210/header.jpg"
+  },
+  {
+    "nombre": "Age of Empires II: Definitive Edition",
+    "descripcion": "Construí una civilización y dirigí ejércitos en batallas de estrategia.",
+    "genero": "estrategia",
+    "plataformas": [
+      "PC",
+      "Xbox"
+    ],
+    "link": "https://store.steampowered.com/app/813780/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/813780/header.jpg"
+  },
+  {
+    "nombre": "Civilization VI",
+    "descripcion": "Desarrollá una civilización y planificá su crecimiento por turnos.",
+    "genero": "estrategia",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "link": "https://store.steampowered.com/app/289070/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/289070/header.jpg"
+  },
+  {
+    "nombre": "Stellaris",
+    "descripcion": "Explorá la galaxia, administrá un imperio espacial y negociá con otras civilizaciones.",
+    "genero": "estrategia",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "link": "https://store.steampowered.com/app/281990/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/281990/header.jpg"
+  },
+  {
+    "nombre": "RimWorld",
+    "descripcion": "Administrá una colonia y organizá sus recursos para sobrevivir a eventos inesperados.",
+    "genero": "estrategia",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox"
+    ],
+    "link": "https://store.steampowered.com/app/294100/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/294100/header.jpg"
+  },
+  {
+    "nombre": "XCOM 2",
+    "descripcion": "Dirigí una resistencia y comandá escuadrones en combates tácticos por turnos.",
+    "genero": "estrategia",
+    "plataformas": [
+      "PC",
+      "PlayStation",
+      "Xbox",
+      "Nintendo Switch"
+    ],
+    "link": "https://store.steampowered.com/app/268500/",
+    "imagen": "https://cdn.akamai.steamstatic.com/steam/apps/268500/header.jpg"
+  }
+]

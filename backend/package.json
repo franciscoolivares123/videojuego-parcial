@@ -1,0 +1,23 @@
+{
+  "name": "tu-videojuego-backend",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "API REST de Tu Videojuego - Parcial 2 Aplicaciones Hibridas",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "dev": "node --env-file=.env main.js",
+    "start": "node --env-file=.env main.js",
+    "seed": "node --env-file=.env scripts/seed.js",
+    "check": "node --test tests/*.test.js"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "mongodb": "^6.19.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5"
+  }
+}
